@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 [ApiController]
 [Route("movimentacoes")]
@@ -11,6 +12,7 @@ public class MovimentacaoController : ControllerBase
         _movimentacaoService = movimentacaoService;
     }
 
+    [Authorize]
     [HttpPost]
     public async Task<ActionResult<Movimentacao>> Movimentar(
         [FromBody] MovimentacaoDTO dto)
@@ -20,6 +22,7 @@ public class MovimentacaoController : ControllerBase
         return Ok(movimentacao);
     }
 
+    [Authorize]
     [HttpGet]
     public async Task<ActionResult<List<Movimentacao>>> Listar()
     {
@@ -28,6 +31,7 @@ public class MovimentacaoController : ControllerBase
         return Ok(movimentacoes);
     }
 
+    [Authorize]
     [HttpGet("produto/{produtoId}")]
     public async Task<ActionResult<List<Movimentacao>>> ListarPorProduto(
         long produtoId)

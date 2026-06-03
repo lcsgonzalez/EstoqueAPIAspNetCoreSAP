@@ -1,42 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\",
+  "WorkspaceRootPath": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\service\\movimentacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\service\\movimentacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\controller\\movimentacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\controller\\movimentacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\movimentacaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\movimentacaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\movimentacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\movimentacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\service\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\service\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\biel1\\onedrive\\\u00E1rea de trabalho\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8CD8E584-2B18-4BE6-AE85-88C0FB97D92F}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|c:\\users\\dev\\desktop\\estoqueapiaspnetcoresap\\estoqueapiaspnetcoresap\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD5A292-6161-8672-AFA0-1B11B8DF0B60}|EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj|solutionrelative:estoqueapiaspnetcoresap\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,127 +38,97 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GlobalExceptionMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\GlobalExceptionMiddleware.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\GlobalExceptionMiddleware.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\GlobalExceptionMiddleware.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\GlobalExceptionMiddleware.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:50.521Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Movimentacao.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Movimentacao.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Movimentacao.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Movimentacao.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Movimentacao.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:49.144Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MovimentacaoDTO.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\MovimentacaoDTO.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\MovimentacaoDTO.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\MovimentacaoDTO.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\MovimentacaoDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:46.906Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "MovimentacaoService.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\MovimentacaoService.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\MovimentacaoService.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\MovimentacaoService.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\MovimentacaoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Service\\MovimentacaoService.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Service\\MovimentacaoService.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Service\\MovimentacaoService.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Service\\MovimentacaoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:43.085Z",
+              "WhenOpened": "2026-06-03T13:55:42.425Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Produto.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Produto.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Produto.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Produto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:42.062Z",
+              "Title": "EstoqueAPIAspNetCoreSAP",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T13:48:33.598Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProdutoDTO.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoDTO.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\ProdutoDTO.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoDTO.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\ProdutoDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "MovimentacaoController.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Controller\\MovimentacaoController.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Controller\\MovimentacaoController.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Controller\\MovimentacaoController.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Controller\\MovimentacaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:39.809Z",
+              "WhenOpened": "2026-06-03T13:37:23.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Program.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Program.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Program.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T13:31:09.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Controller\\LoginController.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Controller\\LoginController.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Controller\\LoginController.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Controller\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T13:29:47.808Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ProdutoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoRepository.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\ProdutoRepository.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoRepository.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\ProdutoRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:36.594Z",
+              "WhenOpened": "2026-06-03T13:26:23.702Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ProdutoService.cs",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoService.cs",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\ProdutoService.cs",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\ProdutoService.cs",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\ProdutoService.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Service\\LoginService.cs",
+              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Service\\LoginService.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Service\\LoginService.cs",
+              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Service\\LoginService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwDAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T22:48:32.507Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "EstoqueAPIAspNetCoreSAP\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\biel1\\OneDrive\\\u00C1rea de Trabalho\\EstoqueAPIAspNetCoreSAP\\EstoqueAPIAspNetCoreSAP\\Properties\\launchSettings.json",
-              "RelativeToolTip": "EstoqueAPIAspNetCoreSAP\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-02T22:44:07.196Z",
+              "WhenOpened": "2026-06-03T13:24:06.755Z",
               "EditorCaption": ""
             }
           ]

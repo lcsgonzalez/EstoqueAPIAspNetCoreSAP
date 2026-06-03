@@ -1,5 +1,37 @@
 [
   {
+    "ContainingType": "EstoqueAPIAspNetCoreSAP.Controller.LoginController",
+    "Method": "Login",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "EstoqueAPIAspNetCoreSAP.DTOs.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EstoqueAPIAspNetCoreSAP.Controller.UsuarioController",
+    "Method": "CriarUsuarioOperador",
+    "RelativePath": "api/Usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "EstoqueAPIAspNetCoreSAP.DTOs.CriarUsuarioRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MovimentacaoController",
     "Method": "Movimentar",
     "RelativePath": "movimentacoes",

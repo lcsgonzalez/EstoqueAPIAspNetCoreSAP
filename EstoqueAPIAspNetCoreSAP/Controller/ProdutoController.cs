@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 [ApiController]
 [Route("produtos")]
@@ -11,6 +12,7 @@ public class ProdutoController : ControllerBase
         _produtoService = produtoService;
     }
 
+    [Authorize]
     [HttpPost]
     public async Task<ActionResult<Produto>> Cadastrar(
         [FromBody] ProdutoDTO dto)
@@ -20,6 +22,7 @@ public class ProdutoController : ControllerBase
         return Ok(produto);
     }
 
+    [Authorize]
     [HttpGet]
     public async Task<ActionResult<List<Produto>>> Listar()
     {
@@ -28,6 +31,7 @@ public class ProdutoController : ControllerBase
         return Ok(produtos);
     }
 
+    [Authorize]
     [HttpGet("{id}")]
     public async Task<ActionResult<Produto>> BuscarPorId(long id)
     {
@@ -36,6 +40,7 @@ public class ProdutoController : ControllerBase
         return Ok(produto);
     }
 
+    [Authorize]
     [HttpPut("{id}")]
     public async Task<ActionResult<Produto>> Atualizar(
         long id,
@@ -46,6 +51,7 @@ public class ProdutoController : ControllerBase
         return Ok(produto);
     }
 
+    [Authorize("ADMINISTRADOR")]
     [HttpDelete("{id}")]
     public async Task<ActionResult<string>> Deletar(long id)
     {

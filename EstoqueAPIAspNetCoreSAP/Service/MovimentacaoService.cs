@@ -22,12 +22,22 @@
         {
             produto.QuantidadeEstoque += dto.Quantidade;
         }
+        else if (dto.Tipo.Equals("SAIDA", StringComparison.OrdinalIgnoreCase))
+        {
+            if (dto.Quantidade > produto.QuantidadeEstoque)
+            {
+                throw new Exception(
+                    $"Saída não permitida: estoque insuficiente. Disponível: {produto.QuantidadeEstoque}. Solicitado: {dto.Quantidade}");
+            }
+
+            produto.QuantidadeEstoque -= dto.Quantidade;
+        }
         else
         {
             throw new Exception(
                 "Tipo de movimentação inválido. Use ENTRADA ou SAIDA");
         }
-
+       
         await _produtoRepository.Atualizar(produto);
 
         var movimentacao = new Movimentacao
